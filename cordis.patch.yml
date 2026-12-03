@@ -1,0 +1,7 @@
+# dsh-course-notes bundle patch：把 host 插件行插入 profile 的插件清单。
+# 用插件管理器以本地目录（file:/link: 绝对路径）安装后会自动应用；
+# 不要在 profile 的 cordis.patch.yml 里再次 insert 同一 id（重复 id 会让加载器报错），
+# 只需按 id 追加 config 覆盖即可。
+- insert:
+    - id: dsh-course-notes
+      name: 'dsh-course-notes'

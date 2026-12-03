@@ -1,0 +1,34 @@
+{
+  "name": "dsh-course-notes",
+  "version": "1.0.0",
+  "description": "视频课程实时总结与知识笔记应用：定时检测浏览器前台 B 站视频课程，按关键词归类学科，结合简介/字幕/弹幕/评论生成知识地图，输出 Word 笔记并投递到新会话。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "scripts",
+    "config.example.json",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "bilibili",
+    "course-notes",
+    "llm"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "pollIntervalMs": 15000,
+  "stablePolls": 2,
+  "platform": "bilibili",
+  "outputDir": "./知识地图",
+  "provider": null,
+  "model": null,
+  "maxTokens": 4096,
+  "titleMinLen": 4,
+  "fetchContent": true,
+  "maxRunsPerHour": 6,
+  "failureCooldownMs": 300000,
+  "maxFailures": 3,
+  "newSession": true,
+  "newSessionAutoRun": true,
+  "newSessionPreset": null,
+  "newSessionCwd": ".",
+  "memoryPrompt": true,
+  "trashRetentionDays": 30
+}
